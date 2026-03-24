@@ -1,0 +1,28 @@
+Metadata-Version: 2.4
+Name: memory-cli
+Version: 0.1.0
+Summary: Harness-agnostic CLI for canonical MEMORY.md management.
+Author: Jason Batiquin
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+
+# memory-cli
+
+Harness-agnostic CLI for managing a canonical `MEMORY.md` file as the source
+of truth for user and project memory.
+
+## Status
+
+Scaffold only. Parser, validation, rendering, and command behavior are stubs.
+
+## Quick Start
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+pip install -e .[dev]
+memory --help
+pytest
+```
